@@ -1,0 +1,8 @@
+work_order_id,open_date,asset_reference,work_type,priority,status,cost_usd
+WO-100,2024-02-21,AST1002,Inspection Follow-up,High,Closed,1800
+WO-101,2024-02-22,Feeder North-1,Repair,Critical,Closed,4200
+WO-102,2024-02-24,Switchgear Main,Preventive Maintenance,Medium,Open,950
+WO-103,2024-02-25,CircuitBreaker C1,Repair,High,Closed,2300
+WO-104,2024-02-27,Transformer A1,Preventive Maintenance,Low,Closed,700
+WO-105,2024-02-28,Feeder East-9,Repair,High,Open,3100
+

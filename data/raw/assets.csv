@@ -1,0 +1,8 @@
+asset_id,asset_name,asset_type,site_code,installation_date,status,manufacturer
+AST-1001,Transformer A1,Transformer,SITE-01,2018-04-12,Active,GridTech
+AST-1002,Transformer A2,Transformer,SITE-01,2019-08-02,Active,GridTech
+AST-2001,Feeder North-1,Feeder,SITE-02,2017-03-18,Active,PowerLine
+AST-2002,Feeder South-1,Feeder,SITE-03,2016-11-25,Active,PowerLine
+AST-3001,Switchgear Main,Switchgear,SITE-02,2020-02-10,Active,Electra
+AST-4001,Circuit Breaker C1,Breaker,SITE-03,2015-06-30,Active,VoltWorks
+

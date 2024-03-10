@@ -1,0 +1,8 @@
+outage_id,event_date,affected_asset,site_code,duration_min,customers_affected,cause_category
+OUT-001,2024-03-01,AST-1002,SITE-01,47,340,Equipment Failure
+OUT-002,2024-03-02,FeederNorth1,SITE-02,88,780,Protection Trip
+OUT-003,2024-03-05,Switchgear Main,SITE-02,22,140,Maintenance Error
+OUT-004,2024-03-07,Breaker C1,SITE-03,64,410,Equipment Failure
+OUT-005,2024-03-09,Transformer A2,SITE01,30,260,Overload
+OUT-006,2024-03-10,Unknown Device,SITE-04,15,55,Unknown
+

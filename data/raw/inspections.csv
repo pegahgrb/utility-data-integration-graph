@@ -1,0 +1,8 @@
+inspection_id,inspection_date,asset_ref,site_ref,condition_score,issue_flag,inspector
+INSP-001,2024-02-10,ast1001,S01,84,N,team_alpha
+INSP-002,2024-02-12,AST 1002,SITE01,61,Y,team_alpha
+INSP-003,2024-02-15,feeder north 1,S-02,58,Y,team_beta
+INSP-004,2024-02-18,switchgear main,SITE-02,76,N,team_beta
+INSP-005,2024-02-19,breaker c1,SITE03,49,Y,team_gamma
+INSP-006,2024-02-20,unknown asset,SITE-99,52,Y,team_gamma
+
